@@ -7,7 +7,7 @@
 ## 💻 Sobre Mim
 
 - 🎓 Graduando em Engenharia de Software pelo CEUB.
-- 🚀 Interessado em desenvolvimento de software, inteligência artificial e tecnologia aplicada à saúde — um interesse que nasceu ainda na graduação em Medicina, onde atuei por 2 anos em Unidades Básicas de Saúde do DF.
+- 🚀 Interessado em desenvolvimento de software, inteligência artificial e tecnologia aplicada à saúde, um interesse que nasceu ainda na graduação em Medicina, onde atuei por 2 anos em Unidades Básicas de Saúde do DF.
 - 🔬 Participo de um projeto de iniciação científica (PIC) aplicando Machine Learning à classificação de risco em triagem hospitalar, com dados do SIH-SUS.
 - 📚 Estudando atualmente Python, Java, C, SQL, HTML, CSS, JavaScript e Figma.
 - 🎯 Buscando evoluir tecnicamente e construir um portfólio profissional sólido.
